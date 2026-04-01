@@ -1,0 +1,47 @@
+body{
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+/* Untuk smartphone */
+@media only screen and
+(min-width: 480px) {
+    h1{
+        font-size: xx-small;
+        font-size: 20px;
+        color: blue;
+    }
+    p{
+        background-color: lightblue;
+        color: #333;
+        font-size: 14px;
+    }
+}
+
+/* Untuk tablet */
+@media only screen and
+(min-width: 768px) {
+    h1{
+        font-size: medium;
+        text-align: center;
+    }
+    p{
+        font-size: 12px;
+    padding: 10px;
+    background-color: lightgray;
+    color: #333;
+    }
+}
+
+/* Untuk laptop-pc */
+@media only screen and
+(min-width: 1200px) {
+    h1{
+        font-size: xx-large;
+        color: darkred;
+    }
+    p{
+        font-size: 22px;
+        background-color: lightcoral;
+        color: black;
+    }
+}
